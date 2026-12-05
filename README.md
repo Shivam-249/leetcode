@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Shivam-249/leetcode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Shivam-249/leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Shivam-249/leetcode/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/Shivam-249/leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Shivam-249/leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Shivam-249/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Shivam-249/leetcode/tree/master/0053-maximum-subarray) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Shivam-249/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Shivam-249/leetcode/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/Shivam-249/leetcode/tree/master/0046-permutations) |
 | [0113-path-sum-ii](https://github.com/Shivam-249/leetcode/tree/master/0113-path-sum-ii) |
 ## Union-Find
 |  |
