@@ -339,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0183-customers-who-never-order](https://github.com/Shivam-249/leetcode/tree/master/0183-customers-who-never-order) |
 | [0511-game-play-analysis-i](https://github.com/Shivam-249/leetcode/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/Shivam-249/leetcode/tree/master/0584-find-customer-referee) |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/Shivam-249/leetcode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/Shivam-249/leetcode/tree/master/0595-big-countries) |
 | [0627-swap-sex-of-employees](https://github.com/Shivam-249/leetcode/tree/master/0627-swap-sex-of-employees) |
 ## Sliding Window
