@@ -8,9 +8,5 @@ public:
             j++;
         }
         sort(nums1.begin(),nums1.end());
-        for(int i=0;i<m+n;i++)
-        {
-            cout<<nums1[i];
-        }
     }
 };
