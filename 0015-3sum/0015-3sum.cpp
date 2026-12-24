@@ -2,32 +2,31 @@ class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
         sort(nums.begin(),nums.end());
+        vector<vector<int>>answer;
         int n=nums.size();
-        vector<vector<int>>ans;
         for(int i=0;i<n-2;i++)
         {
             if(i>0 && nums[i]==nums[i-1])
             continue;
-
-            int start=i+1,end=n-1;
-            while(start<end)
+            int j=i+1,k=n-1;
+            while(j<k)
             {
-                if(nums[start]+nums[end]+nums[i]==0)
+                int sum=nums[i]+nums[j]+nums[k];
+                if(sum==0)
                 {
-                   ans.push_back({nums[i],nums[start],nums[end]});
-                   start++;
-                   end--;
-                   while(start<end && nums[start]==nums[start-1])
-                   start++;
-                   while(start<end && nums[end]==nums[end+1])
-                   end--;
+                    answer.push_back({nums[i],nums[j],nums[k]});
+                    while(j<k && nums[j]==nums[j+1])
+                    j++;
+                    while(j<k && nums[k]==nums[k-1])
+                    k--;
+                    j++,k--;
                 }
-                else if(nums[start]+nums[end]+nums[i]<0)
-                start++;
+                else if(sum<0)
+                j++;
                 else 
-                end--;
+                k--;
             }
         }
-        return ans;
+        return answer;
     }
 };
