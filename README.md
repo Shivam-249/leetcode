@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Shivam-249/leetcode/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/Shivam-249/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/Shivam-249/leetcode/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Shivam-249/leetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shivam-249/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Shivam-249/leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shivam-249/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Shivam-249/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Shivam-249/leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Shivam-249/leetcode/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Shivam-249/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Shivam-249/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Shivam-249/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shivam-249/leetcode/tree/master/0217-contains-duplicate) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Shivam-249/leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shivam-249/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Shivam-249/leetcode/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Shivam-249/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Shivam-249/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Shivam-249/leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Shivam-249/leetcode/tree/master/0141-linked-list-cycle) |
@@ -329,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Shivam-249/leetcode/tree/master/0075-sort-colors) |
 | [1859-sorting-the-sentence](https://github.com/Shivam-249/leetcode/tree/master/1859-sorting-the-sentence) |
 ## Simulation
 |  |
@@ -645,4 +649,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Shivam-249/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shivam-249/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
